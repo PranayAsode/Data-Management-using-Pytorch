@@ -4,7 +4,6 @@ venv
 utils_notebook.ipynb
 test_mongodb.py
 main.py
-flower_data/
 
 # system hidden files
 **/.git
